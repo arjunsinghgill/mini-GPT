@@ -1,0 +1,106 @@
+body, html, * {
+  border : 0px;
+  padding : 0px;
+  margin : 0px;
+  overscroll-behavior : none;
+  background-color : rgba(245,245,245,1);
+  text-align : center;
+}
+
+@font-face {
+  font-family: chiron_go_round_regular; /* set name */
+  src: url(/fonts/chiron_go_round_regular); /* url of the font */
+}
+
+@font-face {
+  font-family: jura_regular; /* set name */
+  src: url(/fonts/jura_regular); /* url of the font */
+}
+
+@font-face {
+  font-family: poiret_one_regular; /* set name */
+  src: url(/fonts/poiret_one_regular); /* url of the font */
+}
+
+.title_main{
+  height : 6vh;
+  font-size: max(clamp(4vh,5vh,50px),clamp(4vw,5vw,50px));
+  font-family: poiret_one_regular;
+  margin: 2vw;
+  padding : 2vw;
+  border: 1vw;
+  color : rgba(245,245,245,1);
+  background-color: rgba(45,45,45,1);
+  border-radius:13px;
+  text-decoration: none;
+}
+
+#tagline {
+  height : 4vh;
+  font-size: max(clamp(2.5vh,3vh,50px),clamp(2.5vw,3vw,50px));
+  font-family: chiron_go_round_regular;
+  margin: 1vw;
+  margin-left: 2vw;
+  margin-right: 2vw;
+  padding : 1vw;
+  padding-left : 2vw;
+  padding-right : 2vw;
+  border: 1vw;
+  border: 3px solid rgba(45,45,45,1);
+  background-color : rgba(245,245,245,1);
+  color: rgba(45,45,45,1);
+  border-radius:10px;
+}
+
+#response_text{
+  font-size: max(clamp(2vh,2.5vh,50px),clamp(2.5vw,3vw,50px));
+  font-family: jura_regular;
+  height : 65vh;
+  margin: 1vw;
+  margin-left: 2vw;
+  margin-right: 2vw;
+  padding : 1vw;
+  padding-left : 2vw;
+  padding-right : 2vw;
+  border: 1vw;
+  border: 3px solid rgba(45,45,45,1);
+  border-radius:10px;
+  overflow : auto;
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none; 
+}
+
+#response_text::-webkit-scrollbar {
+    display: none;
+}
+
+.query_text{
+  font-size: max(clamp(2.5vh,3vh,50px),clamp(2.5vw,3vw,50px));
+  font-family: jura_regular;
+  height : 10vh;
+  margin: 1vw;
+  margin-left: 2vw;
+  margin-right: 2vw;
+  padding : 1vw;
+  padding-left : 2vw;
+  padding-right : 2vw;
+  border: 1vw;
+  border: 3px solid rgba(45,45,45,1);
+  border-radius:10px;
+  overflow : auto;
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none; 
+}
+
+.query_text::-webkit-scrollbar {
+    display: none;
+}
+
+.query_text_gpt {
+  text-align: left;
+}
+
+.query_text_user {
+  text-align: right;
+  background-color : rgba(240,240,240,1);
+}
